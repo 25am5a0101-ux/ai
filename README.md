@@ -6,7 +6,7 @@ ai profficional website
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nova AI - Your AI Assistant</title>
+<title>VAMSI AI - Your AI Assistant</title>
 
 <style>
 * {
